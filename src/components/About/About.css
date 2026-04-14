@@ -1,0 +1,36 @@
+.about { background: var(--bg2); padding: var(--section-y) var(--section-x); }
+.about-inner {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 7rem; max-width: var(--inner-max); margin: 0 auto; align-items: start;
+}
+.about-heading {
+  font-family: var(--font-head);
+  font-size: clamp(var(--text-2xl), 4.5vw, var(--text-3xl));
+  font-weight: 700; line-height: 1.12;
+  letter-spacing: -0.02em; color: var(--text); margin-bottom: 2rem;
+}
+.about-heading em { color: var(--cyan); font-style: normal; }
+.about-p { color: var(--text-muted); font-size: var(--text-base); line-height: 1.9; margin-bottom: 1.1rem; }
+.about-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
+.about-tag {
+  font-family: var(--font-mono); font-size: var(--text-xs);
+  color: var(--text-muted); border: 1px solid var(--border);
+  padding: 0.35rem 0.9rem; border-radius: 4px;
+}
+/* code window */
+.code-window { background: var(--bg3); border-radius: 10px; overflow: hidden; margin-bottom: 1.8rem; border: 1px solid var(--border); }
+.code-titlebar { display: flex; align-items: center; gap: 0.8rem; padding: 0.85rem 1.2rem; background: rgba(255,255,255,0.02); border-bottom: 1px solid var(--border); }
+.code-dots { display: flex; gap: 6px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot-r { background: #ff5f57; } .dot-y { background: #ffbd2e; } .dot-g { background: #28ca41; }
+.code-filename { font-family: var(--font-mono); font-size: var(--text-sm); color: var(--text-dim); margin-left: auto; }
+.code-body { padding: 1.8rem; font-family: var(--font-mono); font-size: var(--text-sm); line-height: 2; color: #cdd6f4; white-space: pre; overflow-x: auto; }
+.ck { color: #c792ea; } .cf { color: #82aaff; } .cs { color: var(--cyan); } .co { color: #f78c6c; } .cm { color: var(--text-dim); } .cp { color: #eefff6; }
+/* quote */
+.about-quote {
+  border-left: 2px solid var(--cyan-border); padding: 1rem 1.5rem;
+  font-family: var(--font-head); font-size: var(--text-lg);
+  color: var(--text-muted); line-height: 1.65;
+}
+.quote-mark { font-size: 3.5rem; color: var(--cyan-border); line-height: 0; vertical-align: -0.6rem; margin-right: 0.2rem; }
+@media (max-width: 900px) { .about { padding: var(--section-y) var(--section-x); } .about-inner { grid-template-columns: 1fr; gap: 3rem; } }
