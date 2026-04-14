@@ -44,7 +44,7 @@ export default function About() {
               {'    '}<span className="cs">'Tailwind'</span>, <span className="cs">'Firebase'</span>{'\n'}
               {'  '}],{'\n'}
               {'  '}<span className="cp">available</span>: <span className="co">true</span>,{'\n'}
-              {'  '}<span className="cm">// let's build something great</span>{'\n'}
+              {'  '}<span className="cm">let's build something great</span>{'\n'}
               {'}'}<span className="ck"> as const</span>;
             </pre>
           </div>

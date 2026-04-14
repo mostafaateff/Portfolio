@@ -4,7 +4,6 @@ const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
 
 export function useScramble(target: string, delay = 0) {
   const [display, setDisplay] = useState('');
-  const frame = useRef(0);
   const raf = useRef<number>(0);
 
   useEffect(() => {

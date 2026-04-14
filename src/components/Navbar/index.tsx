@@ -23,7 +23,7 @@ export default function Navbar() {
     <motion.nav className="navbar" style={{ backgroundColor: bg }}
       initial={{ y: -80, opacity: 0 }} animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: 'circOut' }}>
-      <div className="nav-logo"><span>// </span>MA</div>
+      <div className="nav-logo"><span></span>MA</div>
       <ul className="nav-links">
         {links.map((l, i) => (
           <motion.li key={l} initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }}
